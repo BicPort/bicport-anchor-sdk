@@ -1,7 +1,7 @@
 # bicport-anchor-sdk
 
-**Placeholder** — home for the BicPort anchoring SDK and the **peaq Verify Tier-1 bridge**.
+**Placeholder** — home for BicPort's open-source blockchain libraries.
 
-Open-source (Apache-2.0) tooling to anchor a self-certifying device identity (`did:bp`) on-chain and to bridge hardware-signed device evidence into peaq Verify Tier-1. Code ships as funded grant milestones.
+Open-source (Apache-2.0) tooling to anchor a self-certifying device identity (`did:bp`) and hardware-signed device evidence on public ledgers, and to verify it. Chain-agnostic; code ships as funded milestones.
 
 https://bicport.com
